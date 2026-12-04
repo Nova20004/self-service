@@ -1,4 +1,4 @@
-FROM traefik:v3.7.17@sha256:f4bb143d1135a579b630ed491e17ec50f6f7c9c6a30585ff3d385471d2a86f5a
+FROM traefik:v3.7.19@sha256:a6c0194dda77bcb804824580f36fa7edc56e315b1acfe933366c8b52844a78a4
 LABEL org.opencontainers.image.title="ephemeral-idp edge (traefik)" \
       org.opencontainers.image.source="https://github.com/Nova20004/self-service" \
       org.opencontainers.image.licenses="MIT"
